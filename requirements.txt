@@ -1,0 +1,4 @@
+faster-whisper
+av>=11,<17  # av 19 ne connaît plus metadata_errors, utilisé par faster-whisper 1.2.1
+pydantic>=2
+pytest
